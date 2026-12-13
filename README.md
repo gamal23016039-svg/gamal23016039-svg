@@ -1,107 +1,159 @@
-Gamal Abdelnaser Thabet 👋
+👨‍💻 Gamal Abdelnaser Thabet
 
-Backend Developer | Node.js & TypeScript
-
-Building scalable, secure, and maintainable backend applications.
+<h3 align="center">
+  Backend Developer | Node.js & TypeScript
+</h3>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/gamal-abdelnaser-058575297/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:gamal23016039@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Building+Scalable+Backend+Systems;Designing+RESTful+APIs;Node.js+%7C+Express.js+%7C+TypeScript;MongoDB+%7C+PostgreSQL+%7C+Prisma;Turning+Ideas+Into+Backend+Solutions" alt="Typing SVG" />
+</p>
+
+<p align="center">
   <a href="https://github.com/gamal23016039-svg">
-    <img src="https://komarev.com/ghpvc/?username=gamal23016039-svg&style=for-the-badge&color=blue" />
+    <img src="https://komarev.com/ghpvc/?username=gamal23016039-svg&label=PROFILE+VIEWS&color=0e75b6&style=for-the-badge" />
+  </a>
+  <a href="https://github.com/gamal23016039-svg?tab=followers">
+    <img src="https://img.shields.io/github/followers/gamal23016039-svg?label=Followers&style=for-the-badge&color=blue" />
   </a>
 </p>
 
+🧑‍🚀 About Me
+
+const gamal = {
+    name: "Gamal Abdelnaser Thabet",
+    role: "Backend Developer",
+    education: "Computer Science Student",
+    location: "Egypt 🇪🇬",
+
+    technologies: {
+        languages: ["JavaScript", "TypeScript"],
+        backend: ["Node.js", "Express.js", "NestJS"],
+        databases: ["MongoDB", "PostgreSQL"],
+        orm: ["Mongoose", "Prisma"],
+        tools: ["Docker", "Git", "Postman", "Swagger"]
+    },
+
+    interests: [
+        "Backend Architecture",
+        "Database Design",
+        "API Security",
+        "Scalable Applications"
+    ],
+
+    currentlyLearning: [
+        "Advanced PostgreSQL",
+        "NestJS",
+        "Backend System Design"
+    ]
+};
+
+I'm passionate about designing and building secure, scalable, and maintainable backend applications. I enjoy solving real-world problems, designing databases, and developing RESTful APIs.
+
+⚡ Tech Stack & Tools
+
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Backend+Developer;Building+RESTful+APIs;Node.js+%7C+Express.js+%7C+TypeScript;Database+Design+%7C+Backend+Architecture" alt="Typing SVG" />
+  <img src="https://skillicons.dev/icons?i=js,ts,nodejs,express,nestjs,mongodb,postgres,prisma,docker,git,github,postman,vscode&perline=7" />
 </p>
 
-🚀 About Me
+🚀 Featured Projects
 
-I'm a Computer Science student passionate about Backend Development and building scalable, secure, and maintainable web applications.
-
-💻 Focused on Backend Development using Node.js.
-
-⚙️ Building RESTful APIs with Express.js and TypeScript.
-
-🗄️ Working with MongoDB and PostgreSQL.
-
-🔐 Interested in Authentication, Authorization, and API Security.
-
-🏗️ Exploring Backend Architecture and Database Design.
-
-🎯 Always improving my problem-solving and engineering skills.
-
-🛠️ Tech Stack
-
-Languages
-
+<table>
+<tr>
+<td width="50%">
+<h3 align="center">🎓 EduCore</h3>
+<p align="center">
+<strong>Educational Platform Backend</strong>
+</p>
 <p>
-  <img src="https://skillicons.dev/icons?i=js,ts" />
+Backend system for managing students, teachers, courses, lessons, assignments, enrollments, and learning progress.
 </p>
-
-Backend Development
-
 <p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,nestjs" />
+<strong>Stack:</strong> Node.js · Express.js · MongoDB · Mongoose · Docker
 </p>
-
-Databases & ORM
-
+<p align="center">
+<a href="https://github.com/gamal23016039-svg/EDU-BACKEND">
+<img src="https://img.shields.io/badge/VIEW_PROJECT-238636?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+</p>
+</td>
+<td width="50%">
+<h3 align="center">🏥 MAPSS</h3>
+<p align="center">
+<strong>Medical Appointment & Patient Scheduling System</strong>
+</p>
 <p>
-  <img src="https://skillicons.dev/icons?i=mongodb,postgres,prisma" />
+Hospital appointment management system covering doctors, schedules, patients, bookings, and queues.
 </p>
-
-Tools & Workflow
-
 <p>
-  <img src="https://skillicons.dev/icons?i=docker,git,github,postman,linux,vscode" />
+<strong>Stack:</strong> Node.js · TypeScript · PostgreSQL · Prisma
+</p>
+<p align="center">
+<a href="https://github.com/gamal23016039-svg/MAPSS-_PROJECT">
+<img src="https://img.shields.io/badge/VIEW_PROJECT-238636?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+</p>
+</td>
+</tr>
+<tr>
+<td width="50%">
+<h3 align="center">📝 Notes API</h3>
+<p align="center">
+<strong>RESTful Notes Management API</strong>
+</p>
+<p>
+Backend API focused on user authentication and notes management.
+</p>
+<p>
+<strong>Stack:</strong> Node.js · Express.js · MongoDB
+</p>
+<p align="center">
+<a href="https://github.com/gamal23016039-svg/notes-api">
+<img src="https://img.shields.io/badge/VIEW_PROJECT-238636?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+</p>
+</td>
+<td width="50%">
+<h3 align="center">🛒 E-commerce API</h3>
+<p align="center">
+<strong>E-commerce Backend</strong>
+</p>
+<p>
+Backend project focused on e-commerce functionality and RESTful API development.
+</p>
+<p align="center">
+<a href="https://github.com/gamal23016039-svg/E-commerce-Backend-API">
+<img src="https://img.shields.io/badge/VIEW_PROJECT-238636?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+</p>
+</td>
+</tr>
+</table>
+
+📊 GitHub Analytics
+
+<p align="center">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=gamal23016039-svg&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gamal23016039-svg&layout=compact&theme=tokyonight&hide_border=true" />
 </p>
 
-📂 Featured Projects
+<p align="center">
+  <img width="70%" src="https://streak-stats.demolab.com?user=gamal23016039-svg&theme=tokyonight&hide_border=true" />
+</p>
 
-🎓 EduCore – Educational Platform Backend
+🏆 GitHub Achievements
 
-A backend system for managing educational activities, users, courses, and learning progress.
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=gamal23016039-svg&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6" width="100%" />
+</p>
 
-Tech: Node.js, Express.js, MongoDB, Mongoose, Docker
+🤝 Let's Connect
 
-View Repository
+<p align="center">   <a href="https://www.linkedin.com/in/gamal-abdelnaser-058575297/">     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />   </a>   <a href="mailto:gamal23016039@gmail.com">     <img src="https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />   </a>   <a href="https://github.com/gamal23016039-svg">     <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" />   </a> </p>
 
-🏥 MAPSS – Medical Appointment & Patient Scheduling System
+<p align="center">
+  <b>💡 Build. Learn. Improve. Repeat.</b>
+</p>
 
-A hospital management system focused on appointments, doctor schedules, patient bookings, payments, and queues.
+<p align="center">   <i>Thanks for visiting my profile! Let's build something amazing 🚀</i> </p>
 
-Tech: Node.js, TypeScript, PostgreSQL, Prisma
-
-View Repository
-
-📝 Notes API
-
-A RESTful API for managing notes and user authentication.
-
-Tech: Node.js, Express.js, MongoDB
-
-View Repository
-
-🛒 E-commerce Backend API
-
-A backend project focused on e-commerce functionality and RESTful API development.
-
-View Repository
-
-📊 GitHub Statistics
-
-<p align="center">   <img height="165" src="https://github-readme-stats.vercel.app/api?username=gamal23016039-svg&show_icons=true&theme=tokyonight&hide_border=true" />   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gamal23016039-svg&layout=compact&theme=tokyonight&hide_border=true" /> </p>
-
-<p align="center">   <img src="https://streak-stats.demolab.com?user=gamal23016039-svg&theme=tokyonight&hide_border=true" /> </p>
-
-🤝 Connect With Me
-
-<p align="center">   <a href="https://github.com/gamal23016039-svg">     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />   </a>   <a href="https://www.linkedin.com/in/gamal-abdelnaser-058575297/">     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />   </a>   <a href="mailto:gamal23016039@gmail.com">     <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />   </a> </p>
-
-<p align="center">   <i>Building, Learning, and Improving Every Day 🚀</i> </p>
+<p align="center">   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:0284C7&height=120&section=footer" width="100%" /> </p>
