@@ -1,8 +1,24 @@
-# 👋 Hi, I'm Gamal Abdelnaser Thabet
+# Gamal Abdelnaser Thabet 👋
 
 ### Backend Developer | Node.js & TypeScript
 
-\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Backend+Developer;Building+RESTful+APIs;Node.js+%7C+Express.js+%7C+TypeScript;Database+Design+%7C+Backend+Architecture](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=22\&pause=1000\&color=36BCF7\&center=true\&vCenter=true\&width=650\&lines=Backend+Developer;Building+RESTful+APIs;Node.js+%7C+Express.js+%7C+TypeScript;Database+Design+%7C+Backend+Architecture)" alt="Typing SVG" /> \</p>
+Building scalable, secure, and maintainable backend applications.
+
+\<p align="center">
+&#x20; \<a href="[https://www.linkedin.com/in/gamal-abdelnaser-058575297/](https://www.linkedin.com/in/gamal-abdelnaser-058575297/)">
+&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />
+&#x20; \</a>
+&#x20; \<a href="mailto\:gamal23016039\@gmail.com">
+&#x20;   \<img src="[https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" />
+&#x20; \</a>
+&#x20; \<a href="[https://github.com/gamal23016039-svg](https://github.com/gamal23016039-svg)">
+&#x20;   \<img src="[https://komarev.com/ghpvc/?username=gamal23016039-svg&style=for-the-badge&color=blue](https://komarev.com/ghpvc/?username=gamal23016039-svg\&style=for-the-badge\&color=blue)" />
+&#x20; \</a>
+\</p>
+
+\<p align="center">
+&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Backend+Developer;Building+RESTful+APIs;Node.js+%7C+Express.js+%7C+TypeScript;Database+Design+%7C+Backend+Architecture](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=22\&pause=1000\&color=36BCF7\&center=true\&vCenter=true\&width=650\&lines=Backend+Developer;Building+RESTful+APIs;Node.js+%7C+Express.js+%7C+TypeScript;Database+Design+%7C+Backend+Architecture)" alt="Typing SVG" />
+\</p>
 
 ---
 
@@ -14,36 +30,36 @@ I'm a Computer Science student passionate about Backend Development and building
 - ⚙️ Building RESTful APIs with Express.js and TypeScript.
 - 🗄️ Working with MongoDB and PostgreSQL.
 - 🔐 Interested in Authentication, Authorization, and API Security.
-- 🏗️ Learning Backend Architecture and Database Design.
-- 🎯 Always looking to improve my problem-solving and engineering skills.
+- 🏗️ Exploring Backend Architecture and Database Design.
+- 🎯 Always improving my problem-solving and engineering skills.
 
 ---
 
 ## 🛠️ Tech Stack
 
-**Languages**
-\<br/>
-\
+### Languages
 
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=js,ts](https://skillicons.dev/icons?i=js,ts)" />
+\</p>
 
-**Backend Development**
-\<br/>
-\
+### Backend Development
 
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=nodejs,express,nestjs](https://skillicons.dev/icons?i=nodejs,express,nestjs)" />
+\</p>
 
-**Databases & ORM**
-\<br/>
+### Databases & ORM
 
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=mongodb,postgres,prisma](https://skillicons.dev/icons?i=mongodb,postgres,prisma)" />
+\</p>
 
-\
+### Tools & Workflow
 
-
-**Tools & Technologies**
-\<br/>
-
-
-\
-
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=docker,git,github,postman,linux,vscode](https://skillicons.dev/icons?i=docker,git,github,postman,linux,vscode)" />
+\</p>
 
 ---
 
@@ -60,6 +76,8 @@ A backend system for managing educational activities, users, courses, and learni
 ### 🏥 MAPSS – Medical Appointment & Patient Scheduling System
 
 A hospital management system focused on appointments, doctor schedules, patient bookings, payments, and queues.
+
+**Tech:** Node.js, TypeScript, PostgreSQL, Prisma
 
 [View Repository](https://github.com/gamal23016039-svg/MAPSS-_PROJECT)
 
@@ -89,10 +107,8 @@ A backend project focused on e-commerce functionality and RESTful API developmen
 
 ## 🤝 Connect With Me
 
-\<p align="center">   \<a href="[https://github.com/gamal23016039-svg](https://github.com/gamal23016039-svg)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a>   \<a href="[https://www.linkedin.com/](https://www.linkedin.com/)">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a> \</p>
+\<p align="center">   \<a href="[https://github.com/gamal23016039-svg](https://github.com/gamal23016039-svg)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a>   \<a href="[https://www.linkedin.com/in/gamal-abdelnaser-058575297/](https://www.linkedin.com/in/gamal-abdelnaser-058575297/)">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a>   \<a href="mailto\:gamal23016039\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" />   \</a> \</p>
 
 ---
 
-\<p align="center">
-&#x20; \<i>Building, Learning, and Improving Every Day 🚀\</i>
-\</p>
+\<p align="center">   \<i>Building, Learning, and Improving Every Day 🚀\</i> \</p>
