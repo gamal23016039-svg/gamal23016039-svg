@@ -160,11 +160,19 @@ Backend project focused on e-commerce functionality and RESTful API development.
 
 ---
 
+
 ## 🏆 GitHub Achievements
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=gamal23016039-svg&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6" width="100%" alt="GitHub Trophies" />
+  <a href="https://github.com/gamal23016039-svg">
+    <img
+      src="https://gitshine.com/trophy?username=gamal23016039-svg&theme=tokyonight&no-frame=true&no-bg=true&column=6"
+      width="100%"
+      alt="GitHub Trophies"
+    />
+  </a>
 </p>
+
 
 ---
 
